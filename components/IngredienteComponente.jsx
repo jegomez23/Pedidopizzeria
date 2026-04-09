@@ -18,7 +18,7 @@ export default function IngredienteComponente({ ingrediente, setIngredientes, in
         let ingredienteEditado = {
             id: ingrediente.id,
             nombre: ingrediente.nombre,
-            cantidad: ingrediente.cantidad - 1
+            cantidad: ingrediente.cantidad < 1 ? 0 : ingrediente.cantidad - 1
 
         }
         const ingredienteEditados = ingredientes.map(i => i.id == ingrediente.id ? ingredienteEditado : i)
