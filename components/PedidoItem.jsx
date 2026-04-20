@@ -1,4 +1,4 @@
-export default function PedidoItem ({ingrediente, setIngredientes, ingredientes}){
+export default function PedidoItem ({ingrediente}){
     return (
        
             <div className="flex w-60 text-2xl justify-between px-2 mt-15 rounded-4xl p-2 items-center">
